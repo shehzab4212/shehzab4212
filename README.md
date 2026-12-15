@@ -2,7 +2,7 @@
 
 Lead Software Engineer in Karachi, Pakistan. I build backends and APIs with PHP, Laravel and MySQL, and run them on AWS.
 
-I use AI tools such as Claude Code every day to write, test and review code, and I review everything they produce.
+I work with AI tools such as Claude Code for development, and sometimes for deployment, to deliver faster while keeping code quality high.
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/shehzab-ahmed).
 
@@ -36,4 +36,4 @@ Most of my work is in private company repositories, so little of the code is pub
 | Frontend | Vue.js, JavaScript, Tailwind CSS |
 | Data | MySQL, Redis |
 | Cloud and DevOps | AWS (EC2, RDS, S3), Docker, CI/CD, Linux, Nginx |
-| AI | Claude Code for daily development, Claude API |
+| AI | Claude Code, Claude API |
